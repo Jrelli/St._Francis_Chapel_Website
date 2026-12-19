@@ -41,7 +41,7 @@ Each entry has its own `confirmed:` flag. All confirmed (owner, 2026-10-27).
 | --- | ------------------------------------------------------------------------------------------------------------------------------------- | --------------- |
 | ☑   | Sunday Holy High Mass, 10:00 AM; potluck ~11:30 AM (owner, 2026-10-27)                                                                | Home            |
 | ☑   | Weekday Low Mass, 8:00 AM, Monday – Saturday, Holy Crucifixion Hermitage ("confirm before you go")                                    | Home, Locations |
-| ☑   | Sunday Confession, 9:30 AM (outside; Rosary in Latin inside)                                                                          | Home            |
+| ☑   | Sunday Confession, 9:00 AM (outside; Rosary in Latin inside); was 9:30 AM, changed per the Dec 20 newsletter (owner, 2026-12-19)      | Home, Locations |
 | ☑   | Daily Confession at the Hermitage (ring the bell, ask for Father)                                                                     | Home            |
 | ☑   | First Friday Confession, 5:00 – 5:30 PM                                                                                               | Home            |
 | ☑   | First Saturday Confession, 7:30 – 8:45 AM                                                                                             | Home            |

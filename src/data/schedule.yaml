@@ -31,7 +31,7 @@ sections:
   - title: Confession
     items:
       - days: Sundays
-        time: '9:30 AM'
+        time: '9:00 AM'
         details: Outside, before Mass. The Rosary is prayed in Latin inside.
         confirmed: true
       - days: Daily
