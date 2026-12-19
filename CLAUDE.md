@@ -24,7 +24,7 @@ This is an ongoing project with no phases: work comes as requests from the owner
 - **Owner answers (2026-10-27):** mission statement (own page), Una Voce Tennessee is the 501(c)(3)
   and Saint Francis Mission Chapel is its DBA (EIN, footer wording in `site.nonprofit`), SSPX
   wording = "affiliated with, does not govern", brown seal in the header (B&W engraving tried and reverted 2026-10-29), email only (no phone),
-  donations = GiveSendGo (`site.donateUrl`) + checks (Stripe dropped). Fundraising goal: $300,000
+  donations = GiveSendGo (`site.donateUrl`) + checks (Stripe dropped), except the Pew Fund's Stripe link (`site.pewFund`, owner 2026-12-19). Fundraising goal: $300,000
   everywhere. Directions list the chapel at 1921 Sockless Rd, Dandridge. **Launch: Christmas, 2026-12-25.** Don't publish the current temporary home address.
 - **Calendar:** switched to the real chapel calendar (`site.calendar.id`, public, confirmed 2026-12-19;
   it had no events yet). The local `.env` no longer sets `GOOGLE_CALENDAR_ID`. The Google Cloud keys are

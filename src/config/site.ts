@@ -72,6 +72,20 @@ export const site = {
   checksPayableTo: fact('St. Francis Mission Chapel', true, 'As printed in the newsletter'),
 
   /**
+   * The Pew Fund (Dec 20, 2026 newsletter): buying and transporting the chapel's pews. Shown on
+   * the Donate page. The owner approved the newsletter's Stripe link for it (2026-12-19).
+   * Leave url '' to offer checks only; blank both to hide the section.
+   */
+  pewFund: {
+    goal: fact(5000, true, 'From the Dec 20, 2026 newsletter'),
+    url: fact(
+      'https://donate.stripe.com/eVq7sM5A19VebK8cVc8Vi04',
+      true,
+      'Stripe link from the Dec 20, 2026 newsletter',
+    ),
+  },
+
+  /**
    * Chapel-build fundraising, shown as a progress bar (home, Chapel Build, Donate).
    * Once sheetCsvUrl is set, each build reads the total from that Google Sheet instead, and
    * `raised`/`asOf` here are ignored. See README → "Fundraising total".

@@ -58,6 +58,27 @@ import { has } from '../lib/config';
         </section>
       )}
 
+      {site.pewFund.goal.value > 0 && (
+        <section aria-labelledby="pew-heading">
+          <h2 id="pew-heading">The Pew Fund</h2>
+          <p>
+            We have found pews for the chapel at a good price. Please help us raise{' '}
+            <strong>${site.pewFund.goal.value.toLocaleString('en-US')}</strong> to buy them and
+            bring them to the chapel.
+          </p>
+          {has(site.pewFund.url) && (
+            <p>
+              <a class="button" href={site.pewFund.url.value} rel="noopener">
+                Give to the Pew Fund
+              </a>
+            </p>
+          )}
+          <p>
+            To give by check, write <strong>“Pew Fund”</strong> in the memo line.
+          </p>
+        </section>
+      )}
+
       <section aria-labelledby="tax-heading">
         <h2 id="tax-heading">Tax Deductions</h2>
         <p>
