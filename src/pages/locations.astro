@@ -2,12 +2,21 @@
 import PageIntro from '../components/PageIntro.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 
-// The chapel address is from the owner (2026-10-27): the site launches once Sunday Mass moves
-// there. Hermitage address and times are from the Oct 25, 2026 newsletter.
+// The chapel address is from the owner (2026-10-27). Sunday Mass stays at a temporary location
+// "until further notice" (Father's Ember-days letter, Dec 2026); its address is not published
+// (owner, 2026-12-19), so visitors are sent to the Contact page. When Mass moves to the chapel,
+// remove the temporary card in the template, restore the chapel's note and times, and update
+// the Sunday entries in src/data/schedule.yaml.
+// Hermitage address and times are from the Oct 25, 2026 newsletter.
+const sundayTimes = [
+  '9:00 AM: Confession (outside) and the Rosary in Latin (inside)',
+  '10:00 AM: High Mass',
+];
+
 const locations = [
   {
     name: 'Saint Francis Mission Chapel',
-    note: 'Sunday Mass',
+    note: 'Our new chapel. It is not open for Mass yet; we will announce the first Mass here in the newsletter.',
     address: ['1921 Sockless Rd', 'Dandridge, TN 37725'],
     directions: [
       'From I-40, take Exit 412.',
@@ -16,10 +25,7 @@ const locations = [
       'The road makes a sharp left curve. The chapel is shortly after it, on your right.',
       'Look for the SFMC sign on the right.',
     ],
-    times: [
-      '9:00 AM: Confession (outside) and the Rosary in Latin (inside)',
-      '10:00 AM: High Mass',
-    ],
+    times: [] as string[],
   },
   {
     name: 'Holy Crucifixion Hermitage',
@@ -43,6 +49,18 @@ const query = (address: string[]) => encodeURIComponent(address.join(', '));
       lead="Cell coverage can be spotty on rural roads. Please read the directions before you set out."
     />
     <div class="prose">
+      <section class="card location" aria-labelledby="location-sunday">
+        <h2 id="location-sunday">Sunday Mass</h2>
+        <p>
+          Until our new chapel opens, Sunday Mass is held at a temporary location. Please{' '}
+          <a href="/contact/">contact us</a> for the address.
+        </p>
+        <ul>
+          {sundayTimes.map((t) => (
+            <li>{t}</li>
+          ))}
+        </ul>
+      </section>
       {locations.map((loc, i) => (
         <section class="card location" aria-labelledby={`location-${i}`}>
           <h2 id={`location-${i}`}>{loc.name}</h2>
@@ -55,11 +73,13 @@ const query = (address: string[]) => encodeURIComponent(address.join(', '));
               </>
             ))}
           </p>
-          <ul>
-            {loc.times.map((t) => (
-              <li>{t}</li>
-            ))}
-          </ul>
+          {loc.times.length > 0 && (
+            <ul>
+              {loc.times.map((t) => (
+                <li>{t}</li>
+              ))}
+            </ul>
+          )}
           {'directions' in loc && (
             <>
               <h3>Directions</h3>

@@ -37,18 +37,18 @@ unconfirmed config values have a dotted orange outline (hover to see the TODO).
 
 Each entry has its own `confirmed:` flag. All confirmed (owner, 2026-10-27).
 
-| ✓   | Entry                                                                                                                                 | Used on         |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------- | --------------- |
-| ☑   | Sunday Holy High Mass, 10:00 AM; potluck ~11:30 AM (owner, 2026-10-27)                                                                | Home            |
-| ☑   | Weekday Low Mass, 8:00 AM, Monday – Saturday, Holy Crucifixion Hermitage ("confirm before you go")                                    | Home, Locations |
-| ☑   | Sunday Confession, 9:00 AM (outside; Rosary in Latin inside); was 9:30 AM, changed per the Dec 20 newsletter (owner, 2026-12-19)      | Home, Locations |
-| ☑   | Daily Confession at the Hermitage (ring the bell, ask for Father)                                                                     | Home            |
-| ☑   | First Friday Confession, 5:00 – 5:30 PM                                                                                               | Home            |
-| ☑   | First Saturday Confession, 7:30 – 8:45 AM                                                                                             | Home            |
-| ☑   | Holy Day Confession, 5:00 – 5:30 PM                                                                                                   | Home            |
-| ☑   | Thursday Adoration, 5:00 – 8:00 PM                                                                                                    | Home            |
-| ☑   | Sunday Mass at the chapel, 1921 Sockless Rd, Dandridge, TN 37725. The site launches once Mass is held there (owner email, 2026-10-27) | Home, Locations |
-| ☑   | The note under the schedule ("Times sometimes change…")                                                                               | Home            |
+| ✓   | Entry                                                                                                                                                                                | Used on         |
+| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------- |
+| ☑   | Sunday Holy High Mass, 10:00 AM; potluck ~11:30 AM (owner, 2026-10-27)                                                                                                               | Home            |
+| ☑   | Weekday Low Mass, 8:00 AM, Monday – Saturday, Holy Crucifixion Hermitage ("confirm before you go")                                                                                   | Home, Locations |
+| ☑   | Sunday Confession, 9:00 AM (outside; Rosary in Latin inside); was 9:30 AM, changed per the Dec 20 newsletter (owner, 2026-12-19)                                                     | Home, Locations |
+| ☑   | Daily Confession at the Hermitage (ring the bell, ask for Father)                                                                                                                    | Home            |
+| ☑   | First Friday Confession, 5:00 – 5:30 PM                                                                                                                                              | Home            |
+| ☑   | First Saturday Confession, 7:30 – 8:45 AM                                                                                                                                            | Home            |
+| ☑   | Holy Day Confession, 5:00 – 5:30 PM                                                                                                                                                  | Home            |
+| ☑   | Thursday Adoration, 5:00 – 8:00 PM                                                                                                                                                   | Home            |
+| ☑   | Sunday Mass at a temporary location until the chapel (1921 Sockless Rd, Dandridge) opens; address not published, visitors contact us. Launch as soon as possible (owner, 2026-12-19) | Home, Locations |
+| ☑   | The note under the schedule ("Times sometimes change…")                                                                                                                              | Home            |
 
 ## Images and logos
 
