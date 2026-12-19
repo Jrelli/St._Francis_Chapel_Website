@@ -83,7 +83,8 @@ Pages show a dashed "Coming soon" box where copy is still needed.
 - ☑ Our Story → Diocese of Knoxville notice (Oct 2, 2026), linked as the original PDF
 - ☑ Associated Organizations → Capuchins, SSPX and Una Voce Tennessee descriptions
 - ☑ Our Story → "How the Mission Began": drafted from the Substack posts, reviewed and approved (owner, 2026-10-27)
-- ☐ News → Notes from Father (placeholder), Bulletins (placeholder), Newsletter sign-up and past-issues links (added from the Dec 20, 2026 newsletter)
+- ☑ News → Newsletter and Bulletin: the newsletter is the bulletin for now (Andrew, 2026-10-29); sign-up and past-issues links from the Dec 20, 2026 newsletter. The placeholders were removed for launch (owner, 2026-12-19)
+- ☐ News → Notes from Father: hidden until Father's first letter arrives; add a section to `src/pages/news.astro` then
 - ☑ About → Visiting for the First Time: full text from the chapel's Google Doc (2026-11-02), in `src/data/first-visit.md`; the FAQ repeats the practical points
 - ☑ Chapel Build → "The Project": drafted from the same posts, reviewed and approved (owner, 2026-10-27)
 - ☐ Home: the "Help Us Build a Permanent Home" heading and "Follow the progress" wording
