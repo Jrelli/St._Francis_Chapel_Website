@@ -29,7 +29,7 @@ unconfirmed config values have a dotted orange outline (hover to see the TODO).
 | ☑   | `calendar.id`             | `c_ce9ab…726c6d@group.calendar.google.com`                                                                    | Home (This week, Upcoming), Calendar page | The chapel calendar, public; switched to it 2026-12-19 (owner)                                |
 | ☑   | `calendar.timeZone`       | America/New_York (Eastern)                                                                                    | All dates and times                       | Was America/Chicago in the original brief; corrected 2026-10-27 (Jefferson County is Eastern) |
 | ☐   | `bulletins.driveFolderId` | _(blank)_                                                                                                     | News page                                 | Create the Drive folder and share it as "Anyone with the link"                                |
-| ☐   | `fundraising.sheetCsvUrl` | _(blank: shows $32,300 as of Oct 27, 2026 from `site.ts`)_                                                    | Home, Chapel Build, Donate (progress bar) | Create the Fundraising sheet and publish it to the web as CSV (README → Fundraising total)    |
+| ☐   | `fundraising.sheetCsvUrl` | _(blank: shows $45,600 as of Dec 19, 2026 from `site.ts`)_                                                    | Home, Chapel Build, Donate (progress bar) | Create the Fundraising sheet and publish it to the web as CSV (README → Fundraising total)    |
 | ☑   | `organizations.capuchins` | https://www.porziuncolaproject.com/                                                                           | Associated Organizations                  | (owner, 2026-10-27)                                                                           |
 | ☑   | `organizations.sspx`      | https://sspx.org/                                                                                             | Associated Organizations                  | (owner, 2026-10-27)                                                                           |
 
@@ -83,7 +83,7 @@ Pages show a dashed "Coming soon" box where copy is still needed.
 - ☑ Our Story → Diocese of Knoxville notice (Oct 2, 2026), linked as the original PDF
 - ☑ Associated Organizations → Capuchins, SSPX and Una Voce Tennessee descriptions
 - ☑ Our Story → "How the Mission Began": drafted from the Substack posts, reviewed and approved (owner, 2026-10-27)
-- ☐ News → Notes from Father (placeholder), Bulletins (placeholder), Newsletter sign-up link (placeholder; the newsletter is on Mailchimp)
+- ☐ News → Notes from Father (placeholder), Bulletins (placeholder), Newsletter sign-up and past-issues links (added from the Dec 20, 2026 newsletter)
 - ☑ About → Visiting for the First Time: full text from the chapel's Google Doc (2026-11-02), in `src/data/first-visit.md`; the FAQ repeats the practical points
 - ☑ Chapel Build → "The Project": drafted from the same posts, reviewed and approved (owner, 2026-10-27)
 - ☐ Home: the "Help Us Build a Permanent Home" heading and "Follow the progress" wording
