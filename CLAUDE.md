@@ -5,7 +5,7 @@ Astro 7 → Cloudflare Worker serving static assets only (Workers Builds; not th
 DNS cutover), [CONTENT_GUIDE.md](CONTENT_GUIDE.md) (volunteer editors),
 [CONTENT_TO_CONFIRM.md](CONTENT_TO_CONFIRM.md) (unconfirmed facts).
 
-## Status (as of 2026-10-27)
+## Status (as of 2026-12-19)
 
 This is an ongoing project with no phases: work comes as requests from the owner.
 
@@ -19,19 +19,19 @@ This is an ongoing project with no phases: work comes as requests from the owner
   CONTENT_TO_CONFIRM.md. Photos: resize and strip metadata before committing (public repo).
 - **Owner's open to-do list (2026-10-27):** Staff photos,
   more FAQs, accurate construction-photo descriptions, the News page
-  (`/news/`: Notes from Father, bulletins, newsletter sign-up, all placeholders for now), switch to the real chapel calendar, and the domain cutover. Don't start any of these
+  (`/news/`: Notes from Father, bulletins, newsletter sign-up, all placeholders for now) and the domain cutover. Don't start any of these
   unless asked; for a larger one, propose a short plan first.
 - **Owner answers (2026-10-27):** mission statement (own page), Una Voce Tennessee is the 501(c)(3)
   and Saint Francis Mission Chapel is its DBA (EIN, footer wording in `site.nonprofit`), SSPX
   wording = "affiliated with, does not govern", brown seal in the header (B&W engraving tried and reverted 2026-10-29), email only (no phone),
   donations = GiveSendGo (`site.donateUrl`) + checks (Stripe dropped). Fundraising goal: $300,000
-  everywhere. Directions list the chapel at 1921 Sockless Rd, Dandridge: **launch once
-  Sunday Mass moves there** (~a month). Don't publish the current temporary home address.
-- **Testing setup:** the owner's personal Google Cloud keys plus a personal test calendar, via
-  `GOOGLE_CALENDAR_ID` in the local `.env`. Verified working locally (build fetch and live refresh).
+  everywhere. Directions list the chapel at 1921 Sockless Rd, Dandridge. **Launch: Christmas, 2026-12-25.** Don't publish the current temporary home address.
+- **Calendar:** switched to the real chapel calendar (`site.calendar.id`, public, confirmed 2026-12-19;
+  it had no events yet). The local `.env` no longer sets `GOOGLE_CALENDAR_ID`. The Google Cloud keys are
+  still the owner's personal ones.
   Cloudflare Worker `st-francis-chapel-website` deploys from GitHub `main`. Its build variables
   (Settings → Build → Build variables and secrets) hold the keys plus `GOOGLE_CALENDAR_ID`
-  (delete that one before launch).
+  (the owner is deleting that one; check it's gone before launch).
 - **Domain:** registered at GoDaddy; **DNS moved to Cloudflare 2026-10-30** (bob/ryleigh.ns.cloudflare.com,
   every record verified identical; all DNS only). The old GoDaddy Website Builder page still answers
   until launch, when its two `A @` records and `www` CNAME give way to the Worker's custom domains

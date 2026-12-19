@@ -94,8 +94,8 @@ export const site = {
     /** Public Google Calendar that holds Masses, events and exceptions. */
     id: fact(
       'c_ce9ab84bbff904cd6d26b96e8b6fc1c48fa98fd514c43d4c90b5f1001c726c6d@group.calendar.google.com',
-      false,
-      'Confirm this is the calendar editors will maintain, and that it is public',
+      true,
+      'The chapel calendar: public, confirmed 2026-12-19',
     ),
     timeZone: fact('America/New_York', true, 'Eastern Time: Jefferson County, TN'),
   },
