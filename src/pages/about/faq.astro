@@ -6,7 +6,7 @@ import AboutNav from '../../components/AboutNav.astro';
 import PageIntro from '../../components/PageIntro.astro';
 import raw from '../../data/faq.yaml?raw';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { paragraphs, parseYamlData } from '../../lib/yaml-data';
+import { linkSegments, paragraphs, parseYamlData } from '../../lib/yaml-data';
 
 const FaqSchema = z.object({
   questions: z.array(z.object({ question: z.string().min(1), answer: z.string().min(1) })).min(1),
@@ -28,7 +28,7 @@ const { questions } = parseYamlData(raw, FaqSchema, 'src/data/faq.yaml');
           <summary>{q.question}</summary>
           <div class="faq__answer">
             {paragraphs(q.answer).map((p) => (
-              <p>{p}</p>
+              <p>{linkSegments(p).map((s) => (s.href ? <a href={s.href}>{s.text}</a> : s.text))}</p>
             ))}
           </div>
         </details>

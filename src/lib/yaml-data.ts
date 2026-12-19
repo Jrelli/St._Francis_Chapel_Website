@@ -27,3 +27,25 @@ export const paragraphs = (text: string): string[] =>
     .split(/\n\s*\n/)
     .map((p) => p.replace(/\s*\n\s*/g, ' ').trim())
     .filter(Boolean);
+
+export type TextSegment = { text: string; href?: string };
+
+/**
+ * Splits a paragraph on `[text](/path)` into plain text and links, so editors can link to
+ * other pages of this site from YAML. Only site-relative paths (starting with one `/`) become
+ * links; anything else stays as literal text. Templates render the segments as text and
+ * `<a>` elements, never as HTML.
+ */
+export const linkSegments = (text: string): TextSegment[] => {
+  const segments: TextSegment[] = [];
+  const pattern = /\[([^\]]+)\]\((\/(?!\/)[^)\s]*)\)/g;
+  let last = 0;
+  for (const match of text.matchAll(pattern)) {
+    const [whole, label = '', href = ''] = match;
+    if (match.index > last) segments.push({ text: text.slice(last, match.index) });
+    segments.push({ text: label, href });
+    last = match.index + whole.length;
+  }
+  if (last < text.length) segments.push({ text: text.slice(last) });
+  return segments;
+};

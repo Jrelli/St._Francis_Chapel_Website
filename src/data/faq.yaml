@@ -4,6 +4,8 @@
 #   - Each entry has a `question` and an `answer`.
 #   - Keep the "answer: |" line, and indent every line of the answer by 6 spaces.
 #   - Leave a blank line between paragraphs of an answer.
+#   - To link to another page of this site, write [the words](/page/), e.g.
+#     [contact the parish office](/contact/). Only links starting with "/" work.
 #   - Questions appear in the order listed here.
 
 questions:
@@ -35,7 +37,7 @@ questions:
     answer: |
       Absolutely. All are welcome to attend Holy Mass and experience the beauty and reverence of
       traditional Catholic worship. Whether you are a lifelong Catholic or just curious about the
-      traditional Latin Mass, we welcome your visit. Please contact the parish office to confirm
+      traditional Latin Mass, we welcome your visit. Please [contact the parish office](/contact/) to confirm
       Mass times and locations.
 
   - question: What should I expect at my first Traditional Latin Mass?
