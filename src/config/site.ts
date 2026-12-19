@@ -45,7 +45,7 @@ export const site = {
   phone: fact('', true, 'Email only for now (owner, 2026-10-27)'),
 
   social: {
-    facebook: fact('https://www.facebook.com/saintfrancissspx', true),
+    facebook: fact('https://www.facebook.com/saintfrancismissionchapel', true),
     youtube: fact('https://www.youtube.com/@saintfrancischapel', true),
   },
 
