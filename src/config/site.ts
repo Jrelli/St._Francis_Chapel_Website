@@ -120,7 +120,9 @@ export const site = {
   },
 
   organizations: {
-    capuchins: fact('https://www.porziuncolaproject.com/', true),
+    // Was https://www.porziuncolaproject.com/: on 2026-12-21 it showed Wix's "This domain
+    // isn't connected to a site" (HTTP 404), so the link is hidden until there's a working one.
+    capuchins: fact('', false, 'porziuncolaproject.com stopped working 2026-12-21; ask Andrew'),
     sspx: fact('https://sspx.org/', true),
   },
 };
