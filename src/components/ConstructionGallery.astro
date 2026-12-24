@@ -1,7 +1,8 @@
 ---
 /**
  * Photo grid built from every image in src/assets/photos/construction/ (filename order).
- * Alt text comes from src/data/construction-photos.yaml. Each thumbnail links to a larger
+ * Captions come from src/data/construction-photos.yaml; a photo without one shows no caption and
+ * gets generic alt text (it's a link, so screen readers still need a name for it). Each thumbnail links to a larger
  * copy, which src/scripts/lightbox.ts opens over the page with Previous/Next buttons.
  */
 import { z } from 'astro/zod';
@@ -15,7 +16,7 @@ const files = import.meta.glob<{ default: ImageMetadata }>(
   '../assets/photos/construction/*.{jpg,jpeg,png,webp}',
   { eager: true },
 );
-const altText = parseYamlData(
+const captions = parseYamlData(
   raw ?? '',
   z
     .record(z.string(), z.string())
@@ -31,7 +32,7 @@ const photos = await Promise.all(
       const src = files[path]!.default;
       const name = path.split('/').pop() ?? '';
       const large = await getImage({ src, width: Math.min(src.width, 1600), format: 'jpeg' });
-      return { src, large: large.src, alt: altText[name] ?? 'Construction progress at the chapel' };
+      return { src, large: large.src, caption: captions[name] ?? '' };
     }),
 );
 ---
@@ -40,10 +41,15 @@ const photos = await Promise.all(
   <ul class="gallery" role="list">
     {photos.map((photo) => (
       <li>
-        <a href={photo.large} class="gallery__link" data-lightbox="construction">
+        <a
+          href={photo.large}
+          class="gallery__link"
+          data-lightbox="construction"
+          data-caption={photo.caption}
+        >
           <Image
             src={photo.src}
-            alt={photo.alt}
+            alt={photo.caption || 'Construction progress at the chapel'}
             widths={[320, 480, 720]}
             sizes="(min-width: 64em) 17rem, (min-width: 40em) 30vw, 46vw"
             class="gallery__img"

@@ -1,38 +1,31 @@
-# Descriptions (alt text) for the construction photos in src/assets/photos/construction/.
-# Screen readers read these aloud, so describe what's in the photo in one sentence.
+# Captions for the construction photos in src/assets/photos/construction/.
+# The caption shows under the photo when it is opened, and screen readers read it aloud.
 #
-# To add a photo: put the file in that folder (photos appear in filename order), then add
-# a line here: the filename, a colon, and the description in "quotes".
-# Photos without a line here still appear, with a generic description.
+# To add a photo: put the file in that folder (photos appear in filename order). If you know
+# what it shows, add a line here: the filename, a colon, and a short caption in "quotes".
+# Only write what you know is true (who, what, where). Don't describe what anyone can see.
+# Photos without a line here appear with no caption.
+#
+# Sources: 02 from the owner; 16-18 from the Nov 1 newsletter; the rest from the chapel's Facebook posts.
 
-construction-01.jpg: 'A volunteer works at a sawhorse table while a friar looks on inside the metal building'
-construction-02.jpg: 'A friar in a brown habit seated at a folding table, with a statue of Our Lady behind him'
-construction-03.jpg: 'A friar steadies a tall wooden post during framing'
-construction-04.jpg: 'A statue of Our Lady beside a lectern inside the building during construction'
-construction-05.jpg: 'A volunteer in a work apron stands in the doorway of an equipment trailer'
-construction-06.jpg: 'Two friars working at a wooden framework on the concrete floor'
-construction-07.jpg: 'A volunteer on a scissor lift fastens framing high on the wall'
-construction-08.jpg: 'Stacks of lumber and a scissor lift inside the building'
-construction-09.jpg: 'Floor framing laid out on the concrete, with double wooden doors on the far wall'
-construction-10.jpg: 'A volunteer stands a tall board upright beside the double wooden doors'
-construction-11.jpg: 'Volunteers assembling wall framing on the floor'
-construction-12.jpg: 'Volunteers working at a table near the open bay door'
-construction-13.jpg: 'A friar moves materials through the large open bay door'
-construction-14.jpg: 'Two volunteers measure and mark boards on the floor'
-construction-15.jpg: 'A friar outside the building beside the open doorway, with trees in autumn color behind'
-construction-16.jpg: 'The new altar built by Br. Paul, on a low platform between statues of Our Lady and a saint holding the Christ Child, with new wooden rail framing in front'
-construction-17.jpg: 'The newly installed confessionals: two framed booths with drywall inside, beside a stepladder'
-construction-18.jpg: "The chapel's grand arched double wooden doors, set into new wall framing"
-construction-19.jpg: 'Two friars unload long boards from a trailer outside the open bay door'
-construction-20.jpg: 'A worker on a scissor lift beside the tall new framing of the wall between the sanctuary and the sacristy'
-construction-21.jpg: 'A wide view of the building interior, with new wall framing along the far end and wooden rail framing at left'
-construction-22.jpg: 'A volunteer kneels on the floor to work on the base of a wooden altar'
-construction-23.jpg: 'A white canopy tent set up inside the building as a makeshift dining room for the friars'
-construction-24.jpg: 'An excavator lifts a full flight of wooden stairs inside the building'
-construction-25.jpg: 'The new wooden stairs in place, leading up to the future choir loft and the office and classroom area'
-construction-26.jpg: 'Volunteers work together at the altar, beneath a crucifix on a red curtain'
-construction-27.jpg: 'The framed utility room, with blue tubing on the wall and the chapel bell at the right edge'
-construction-28.jpg: 'The barn before construction began, with a red tractor parked on the dirt floor'
-construction-29.jpg: 'The altar of St. Joseph, with a red altar cloth, candles, and a statue of St. Joseph holding the Christ Child'
-construction-30.jpg: 'Tall stacks of wrapped lumber stored inside the building'
-construction-31.jpg: 'Father David Mary sits on a pew inside the tent, reviewing the chapel blueprints'
+construction-02.jpg: 'Father David Mary at the Future Chapel site'
+construction-03.jpg: 'Brother Seraphin at work'
+construction-05.jpg: 'Matt, one of our volunteers'
+construction-13.jpg: 'The friars moving lumber'
+construction-14.jpg: 'Measure twice, cut once'
+construction-16.jpg: 'The new altar, built by Br. Paul'
+construction-17.jpg: 'The new confessionals'
+construction-18.jpg: 'The chapel doors'
+construction-19.jpg: 'The friars unloading lumber'
+construction-20.jpg: 'Building the wall between the sanctuary and the sacristy'
+construction-21.jpg: 'More walls going up'
+construction-22.jpg: 'Christian, one of our volunteers'
+construction-23.jpg: "The friars' makeshift dining room"
+construction-24.jpg: 'Moving the stairs with an excavator'
+construction-25.jpg: 'The stairs to the future choir loft'
+construction-26.jpg: 'Our volunteers at work'
+construction-27.jpg: 'The future utility room'
+construction-28.jpg: 'The barn before it became the chapel'
+construction-29.jpg: 'The St. Joseph altar'
+construction-30.jpg: 'Lumber for the chapel'
+construction-31.jpg: 'Father David Mary reviewing the chapel blueprints'

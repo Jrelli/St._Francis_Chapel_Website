@@ -11,14 +11,14 @@ This is an ongoing project with no phases: work comes as requests from the owner
 
 - **Built:** scaffold, config, layout, home page, pages, calendar module, docs, CI.
 - **Content batch (2026-10-26):** new tagline (an aerial-photo hero was tried and removed at the owner's request), church illustration on the home
-  build box, construction gallery (auto-loads `src/assets/photos/construction/`, alt text in
-  `src/data/construction-photos.yaml`), staff (`src/data/staff.yaml`), FAQ (`src/data/faq.yaml`),
+  build box, construction gallery (auto-loads `src/assets/photos/construction/`, captions in
+  `src/data/construction-photos.yaml`: short and verified only, never AI-style descriptions; owner, 2026-12-24), staff (`src/data/staff.yaml`), FAQ (`src/data/faq.yaml`),
   mission-organization copy (About, Organizations), the letter to Bishop Beckman
   (`src/data/letters/`, verbatim) and the Diocese's Oct 2 notice (`public/documents/`, original PDF;
   section titled "The Response from the Diocese of Knoxville" per the owner; the PDF itself is a public Notice to the Faithful). Open wording questions are in
   CONTENT_TO_CONFIRM.md. Photos: resize and strip metadata before committing (public repo).
 - **Owner's open to-do list (2026-10-27):** Staff photos,
-  more FAQs, accurate construction-photo descriptions, the News page
+  more FAQs, the News page
   (`/news/`: Notes from Father, bulletins, newsletter sign-up, all placeholders for now) and the domain cutover. Don't start any of these
   unless asked; for a larger one, propose a short plan first.
 - **Owner answers (2026-10-27):** mission statement (own page), Una Voce Tennessee is the 501(c)(3)
