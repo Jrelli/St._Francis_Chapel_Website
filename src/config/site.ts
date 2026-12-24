@@ -47,6 +47,8 @@ export const site = {
   social: {
     facebook: fact('https://www.facebook.com/saintfrancismissionchapel', true),
     youtube: fact('https://www.youtube.com/@saintfrancischapel', true),
+    /** The channel's "Homilies" playlist: new homilies added to it need no website change. */
+    homilies: fact('https://www.youtube.com/playlist?list=PLM_-UIv75PDE', true),
   },
 
   /** Short pitch used on the home page and Chapel Build page. */

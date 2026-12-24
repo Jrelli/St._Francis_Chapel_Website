@@ -30,8 +30,8 @@ This is an ongoing project with no phases: work comes as requests from the owner
   it had no events yet). The local `.env` no longer sets `GOOGLE_CALENDAR_ID`. The Google Cloud keys are
   still the owner's personal ones.
   Cloudflare Worker `st-francis-chapel-website` deploys from GitHub `main`. Its build variables
-  (Settings → Build → Build variables and secrets) hold the keys plus `GOOGLE_CALENDAR_ID`
-  (the owner is deleting that one; check it's gone before launch).
+  (Settings → Build → Build variables and secrets) hold the keys. The old
+  `GOOGLE_CALENDAR_ID` override is gone (owner, 2026-12-24).
 - **Domain:** registered at GoDaddy; **DNS moved to Cloudflare 2026-10-30** (bob/ryleigh.ns.cloudflare.com,
   every record verified identical; all DNS only). The old GoDaddy Website Builder page still answers
   until launch, when its two `A @` records and `www` CNAME give way to the Worker's custom domains

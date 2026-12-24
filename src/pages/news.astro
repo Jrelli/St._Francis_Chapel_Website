@@ -1,7 +1,7 @@
 ---
 /**
- * News: the weekly newsletter, which also serves as the chapel's bulletin for now
- * (Andrew, 2026-10-29: "Is it the same as the bulletin? Yes, for now").
+ * News: Father's homilies (a link to the YouTube playlist) and the weekly newsletter, which also
+ * serves as the chapel's bulletin for now (Andrew, 2026-10-29: "Is it the same as the bulletin? Yes, for now").
  *
  * Planned, not shown until there is content (owner, 2026-12-19):
  * - "Notes from Father": letters from Father David Mary. Add a section here when the first arrives.
@@ -9,15 +9,22 @@
  *   bulletin ever stops being the newsletter.
  */
 import PageIntro from '../components/PageIntro.astro';
+import { site } from '../config/site';
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { has } from '../lib/config';
+
+const { homilies } = site.social;
 ---
 
 <BaseLayout
   title="News"
-  description="The weekly newsletter and bulletin of Saint Francis Mission Chapel: Mass details, announcements, and the week’s schedule."
+  description="Father David Mary’s homilies and the weekly newsletter and bulletin of Saint Francis Mission Chapel."
 >
   <div class="container section">
-    <PageIntro title="News" lead="Our weekly newsletter, which is also the chapel’s bulletin." />
+    <PageIntro
+      title="News"
+      lead="Father’s homilies, and our weekly newsletter, which is also the chapel’s bulletin."
+    />
     <div class="prose">
       <section aria-labelledby="newsletter-heading">
         <h2 id="newsletter-heading">Newsletter and Bulletin</h2>
@@ -39,6 +46,27 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           .
         </p>
       </section>
+
+      {has(homilies) && (
+        <section id="homilies" aria-labelledby="homilies-heading">
+          <h2 id="homilies-heading">Father’s Homilies</h2>
+          <p>
+            Watch Father David Mary’s homilies from Sundays and feast days on our YouTube channel.
+          </p>
+          {/* A plain link, not an embedded player: embeds load YouTube's cookies and trackers. */}
+          <p>
+            <a href={homilies.value} rel="noopener">
+              Watch the homilies on YouTube
+            </a>
+          </p>
+        </section>
+      )}
     </div>
   </div>
 </BaseLayout>
+
+<style>
+  section + section {
+    margin-top: 2.5rem;
+  }
+</style>
