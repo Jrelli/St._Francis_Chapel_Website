@@ -1,6 +1,7 @@
 ---
 /**
- * Photo grid built from every image in src/assets/photos/construction/ (filename order).
+ * Photo grid built from every image in src/assets/photos/construction/, newest first
+ * (highest number in the filename first).
  * Captions come from src/data/construction-photos.yaml; a photo without one shows no caption and
  * gets generic alt text (it's a link, so screen readers still need a name for it). Each thumbnail links to a larger
  * copy, which src/scripts/lightbox.ts opens over the page with Previous/Next buttons.
@@ -27,7 +28,7 @@ const captions = parseYamlData(
 
 const photos = await Promise.all(
   Object.keys(files)
-    .sort()
+    .sort((a, b) => b.localeCompare(a, 'en', { numeric: true }))
     .map(async (path) => {
       const src = files[path]!.default;
       const name = path.split('/').pop() ?? '';
