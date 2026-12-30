@@ -94,8 +94,8 @@ export const site = {
    */
   fundraising: {
     goal: fact(300000, true, 'Owner: reference $300,000 everywhere (2026-10-27)'),
-    raised: fact(52200, true, 'From the Dec 27, 2026 newsletter ("$52.2k")'),
-    asOf: fact('2026-12-23', true, 'Date the Dec 27 newsletter was sent'),
+    raised: fact(54600, true, 'From the Jan 3, 2027 newsletter ("$54.6k")'),
+    asOf: fact('2026-12-30', true, 'Date the Jan 3 newsletter was sent'),
     sheetCsvUrl: fact('', false, 'Publish the fundraising Google Sheet to the web as CSV'),
   },
 
